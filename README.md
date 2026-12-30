@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Dynamic Programming
 |  |
@@ -25,4 +26,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
