@@ -52,4 +52,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/0278-first-bad-version) |
+## Math
+|  |
+| ------- |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
+## Greedy
+|  |
+| ------- |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/Himanshu646-svg/Leetcode_DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 <!---LeetCode Topics End-->
